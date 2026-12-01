@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "baseline_id": "delivery_20261028",
+  "delivery_root": "LDPC_Delivery/LDPC_Delivery",
+  "matrix_index": "matrices/index.json",
+  "executable": "LDPC_Delivery/LDPC_Delivery/01_Cmodel/build/ldpc_sim.exe",
+  "executable_sha256": "8bb3aec6a311bdd2392e0a7f71ca5bc2843d4fa91de89a9915e53cbc9e9ee7ab",
+  "primary_quant": "10/8",
+  "review_quant": "9/7",
+  "kernel": "sse2",
+  "iterations": 27,
+  "early": 0,
+  "alpha": [
+    0.875,
+    1.0,
+    20
+  ],
+  "ber_scope": "K information bits",
+  "source": "random_information",
+  "channel": "BPSK_AWGN",
+  "snr_axis": "Eb/N0 per information bit (dB)",
+  "hard_decision": "APP <= 0 maps to 1",
+  "quantizations": {
+    "10/8": {
+      "app_limit": 511,
+      "c2v_limit": 127,
+      "llr_scale": 8
+    },
+    "9/7": {
+      "app_limit": 255,
+      "c2v_limit": 63,
+      "llr_scale": 4
+    }
+  },
+  "notes": [
+    "Delivery run.py and verify.py have stale matrix hashes for modes 7/8; use workspace entry tools/simulate.py and tools/verify_package.py.",
+    "AFF3CT SPA is an optional diagnostic; it is not the fixed-point scoring model.",
+    "No performance gain has been measured by this directory cleanup."
+  ]
+}

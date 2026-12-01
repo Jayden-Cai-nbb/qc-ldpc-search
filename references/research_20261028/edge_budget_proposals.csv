@@ -1,0 +1,12 @@
+﻿mode,baseline_edges,baseline_h1_edges,baseline_h2_edges,proposed_total_low,proposed_total_high,initial_h2_fixed,h1_low,h1_high,edge_visits_27_low,edge_visits_27_high,max_row_capacity,measured_latency,status,rationale
+0,86,32,54,84,92,True,30,38,72576,79488,8,,proposed_ablation_strata_not_calibrated,4个信息列；小幅调整每列冗余，保留E=86对照
+1,89,35,54,86,94,True,32,40,148608,162432,8,,proposed_ablation_strata_not_calibrated,4个信息列；保留度13强列邻域，审查角色而非强行均衡
+2,89,33,56,87,95,True,31,39,300672,328320,8,,proposed_ablation_strata_not_calibrated,4个信息列且有度3弱列；先保护其连通再分配H1边
+3,92,42,50,88,98,True,38,48,38016,42336,8,,proposed_ablation_strata_not_calibrated,8个信息列；低信息重量2的码字已有35重量见证
+4,90,42,48,88,96,True,40,48,76032,82944,8,,proposed_ablation_strata_not_calibrated,8个信息列；单信息位23重量见证提示检查H2逆抵消
+5,94,44,50,90,100,True,40,50,155520,172800,8,,proposed_ablation_strata_not_calibrated,8个信息列；单信息位25重量见证，不能只增加Z
+6,92,42,50,88,98,True,38,48,304128,338688,8,,proposed_ablation_strata_not_calibrated,8个信息列；对较大Z分开评价传播与低权支撑
+7,94,59,35,92,98,True,57,63,19872,21168,8,,proposed_ablation_strata_not_calibrated,Z=8且最大行重8；先改现有支撑，有限加边只放容量允许的行
+8,93,57,36,91,97,True,55,61,39312,41904,8,,proposed_ablation_strata_not_calibrated,Z=16；生成行12重量，H1/H2耦合优先于统一删边
+9,98,59,39,96,102,True,57,63,82944,88128,8,,proposed_ablation_strata_not_calibrated,98边交付基准；全图度2循环及18重量见证分别诊断
+10,92,54,38,90,98,True,52,60,155520,169344,8,,proposed_ablation_strata_not_calibrated,92边；16重量单信息位码字，允许H1/H2重分配

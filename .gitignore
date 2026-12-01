@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.log
+.venv/
+build/
+bin/
+runs/
+experiments/
+checksums.json
+tools/samplers/
+LDPC_Delivery/LDPC_Delivery/04_结果/
+.local/

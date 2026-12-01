@@ -1,0 +1,3 @@
+[submodule "external_tools/aff3ct"]
+	path = external_tools/aff3ct
+	url = https://github.com/aff3ct/aff3ct.git

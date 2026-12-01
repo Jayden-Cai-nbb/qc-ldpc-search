@@ -1,0 +1,43 @@
+{
+  "profile": "R12_mode8_calibrated_v7_20261101_fresh_start",
+  "mode": 8,
+  "tail_offsets_db": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "FER_margin": 1.0,
+  "UFE_margin": 1.0,
+  "selection_cohort": 8,
+  "selection_looks": [
+    400000,
+    1000000,
+    4000000,
+    16000000
+  ],
+  "selection_alpha": 0.1,
+  "selection_minutes": 45,
+  "selection_budget_fraction": 0.35,
+  "selection_policy": "Predeclare up to four diverse training cohorts. Screen FER/UFE first at the lowest mandatory SNR. Replace an entirely vetoed training cohort within its budget. Never replace formally frozen finalists.",
+  "formal_policy": "Unchanged: positive primary BER gain, original9/7 review criterion, every FER/UFE upper ratio <=1.0 at all three mandatory SNRs with fresh samples.",
+  "search_policy": {
+    "version": 7,
+    "training_tail_fraction": 0.12,
+    "training_tail_slice_seconds": 60,
+    "training_tail_candidates": 48,
+    "training_tail_cohort": 6,
+    "training_tail_alpha": 0.1,
+    "training_tail_looks": [
+      400000,
+      1000000,
+      4000000,
+      16000000
+    ],
+    "selection_max_cohorts": 4,
+    "formal_reserve_seconds": 5400,
+    "role_note": "Retain two repair-lineage and two restricted-spectrum parents, add up to two repair and one spectrum candidate per refinement epoch. Lexicographic restricted spectrum is only a coverage heuristic, never a proof of performance.",
+    "budget_note": "These are bounded research allocation parameters. Strict acceptance thresholds do not change. A slower constructor rate is expected; no gain or throughput improvement is presumed.",
+    "training_tail_accrual": true,
+    "training_tail_initial_seconds": 30
+  }
+}

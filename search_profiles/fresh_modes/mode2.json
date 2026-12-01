@@ -1,0 +1,44 @@
+{
+  "profile": "R18_mode2_finite_length_v9_fresh_start",
+  "mode": 2,
+  "tail_offsets_db": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "FER_margin": 1.0,
+  "UFE_margin": 1.0,
+  "selection_cohort": 4,
+  "selection_looks": [
+    80000,
+    400000,
+    1000000
+  ],
+  "selection_alpha": 0.1,
+  "selection_minutes": 3,
+  "selection_budget_fraction": 0.1,
+  "selection_policy": "Predeclare up to four diverse training cohorts. Screen FER/UFE first at the lowest mandatory SNR. Replace an entirely vetoed training cohort within its budget. Never replace formally frozen finalists.",
+  "formal_policy": "Requested quantization scope must be sealed before activation. Independent positive10/8 gain and all3SNR x FER/UFE upper ratios<=1.0; no claim from training.",
+  "search_policy": {
+    "version": 9,
+    "training_tail_fraction": 0.02,
+    "training_tail_slice_seconds": 30,
+    "training_tail_candidates": 16,
+    "training_tail_cohort": 4,
+    "training_tail_alpha": 0.1,
+    "training_tail_looks": [
+      80000,
+      400000,
+      1000000
+    ],
+    "selection_max_cohorts": 2,
+    "formal_reserve_seconds": 600,
+    "role_note": "Same-edge and restricted-spectrum coverage; no error-orbit repair lineage is claimed. Restricted spectrum is exact only for information weights1/2, never a full distance certificate.",
+    "budget_note": "Training-risk accrual is capped at2percent; up to2 formal finalists; three modes share8 workers and a single user-authorized wall deadline.",
+    "training_tail_accrual": true,
+    "training_tail_initial_seconds": 15,
+    "max_formal_finalists": 2,
+    "stop_confirmed_tail_points": true,
+    "finish_planned_looks_until_deadline": true
+  }
+}
